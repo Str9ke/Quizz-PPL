@@ -971,6 +971,9 @@ def write_status_file(path="_skeyes_status.txt"):
         f.write("ok\n" if not _FAILURES else "\n".join("FAIL " + x for x in _FAILURES) + "\n")
 
 
+WAF_PROBE_PATH = "/opersite/opmeteoindex.do?cmd=init"
+
+
 def _waf_clearance_cookies():
     """Depuis début septembre 2026, ops.skeyes.be est derrière un Azure Application Gateway
     WAF qui renvoie 403 + un défi JavaScript à tout client qui n'exécute pas de JS (requests,
@@ -1002,12 +1005,16 @@ def _waf_clearance_cookies():
         _lap(f"waf: navigateur lancé ({browser.version})")
         ctx = browser.new_context(locale="fr-BE", user_agent=BROWSER_UA)
         page = ctx.new_page()
-        page.goto(f"{SKEYES_BASE}/opersite/login.do", wait_until="domcontentloaded", timeout=60000)
+        # Depuis le 03/12/2026, login.do n'est plus filtré par le WAF : seules les pages
+        # internes (opmeteoindex.do, opmet.do…) le sont. On ouvre donc une page interne,
+        # qui déclenche le défi puis renvoie (sans session) vers la page de connexion.
+        page.goto(f"{SKEYES_BASE}{WAF_PROBE_PATH}", wait_until="domcontentloaded", timeout=60000)
         _lap("waf: page chargée")
         # Défi résolu = cookie de dégagement du WAF reçu ET vraie page Skeyes affichée.
         # (Depuis le 13/10/2026, login.do n'affiche plus le formulaire mais un bouton
         # « LOGIN » : attendre le formulaire faisait conclure à tort à un échec.)
         ok = False
+        cookie_since = None
         deadline = time.time() + 30
         while time.time() < deadline:
             names = [c["name"] for c in ctx.cookies()]
@@ -1019,7 +1026,12 @@ def _waf_clearance_cookies():
                 has_form = page.locator("form[name=loginForm], input[type=password]").count() > 0
             except Exception:
                 has_form = False
-            if "appgw_azwaf_jsclearance" in names and ("skeyes" in title or has_form):
+            has_cookie = "appgw_azwaf_jsclearance" in names
+            if has_cookie and cookie_since is None:
+                cookie_since = time.time()
+            # Cookie reçu ET vraie page Skeyes — ou cookie présent depuis 2 s (la page
+            # interne peut renvoyer ailleurs que sur le formulaire de connexion).
+            if has_cookie and ("skeyes" in title or has_form or time.time() - cookie_since > 2):
                 ok = True
                 _lap("waf: défi résolu")
                 break
@@ -1057,7 +1069,9 @@ def make_skeyes_session():
             spec["error"] = e
     spec_thread = threading.Thread(target=_speculative, daemon=True)
     spec_thread.start()
-    probe = session.get(f"{SKEYES_BASE}/opersite/login.do", timeout=30)
+    # Test sur une page INTERNE : login.do répond 200 même quand le WAF bloque le reste
+    # (cas du 03/12/2026 : le script concluait « pas de WAF » et tout l'OPMET tombait en 403).
+    probe = session.get(f"{SKEYES_BASE}{WAF_PROBE_PATH}", timeout=30, allow_redirects=False)
     if probe.status_code != 403:
         return session
     print(f"Skeyes WAF detected (Server={probe.headers.get('Server')}), solving JS challenge with Chromium...")
@@ -1080,8 +1094,8 @@ def make_skeyes_session():
         return session
     for c in cookies:
         session.cookies.set(c["name"], c["value"], domain=c["domain"], path=c.get("path", "/"))
-    check = session.get(f"{SKEYES_BASE}/opersite/login.do", timeout=30)
-    print(f"After WAF clearance: login.do status={check.status_code}")
+    check = session.get(f"{SKEYES_BASE}{WAF_PROBE_PATH}", timeout=30, allow_redirects=False)
+    print(f"After WAF clearance: {WAF_PROBE_PATH} status={check.status_code}")
     if check.status_code == 403:
         _record_failure("waf", "cookie de dégagement WAF refusé par requests (403)")
     return session
