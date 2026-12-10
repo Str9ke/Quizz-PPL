@@ -241,6 +241,9 @@ synchronisés, hors ligne, page originale en pleine largeur par défaut + vision
 - Une mise à jour d'APK signée par une autre clé → « Application non installée » (voir signature).
 - L'action `setup-android` : ne pas installer le paquet SDK `tools` (retiré par Google) — `packages: 'platform-tools'`.
 - Les workflows automatiques poussent sur `main` en même temps que toi : conflits → `git pull --rebase`.
+- **WAF Azure de Skeyes** (`_waf_clearance_cookies`, `make_skeyes_session` dans `fetch_notams.py`) : depuis le 03/12/2026 la page de
+  connexion n'est plus filtrée, seules les pages internes le sont → le test et le défi Chromium se font sur `WAF_PROBE_PATH`
+  (`opmeteoindex.do`). Symptôme d'une nouvelle panne : « 403 Forbidden … opmet.do » dans l'encart OPMET.
 - `__pycache__`, `node_modules`, `*.har`, `_ci_logs*` ne doivent pas être versionnés.
 
 ## Comment travailler
