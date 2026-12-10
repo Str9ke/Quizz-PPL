@@ -1,1 +1,133 @@
-<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><style>body{font-family:monospace;font-size:12px;padding:10px;margin:0;background:#ffeeee;}</style></head><body><h3>Erreur OPMET Skeyes</h3><p><strong>Session perdue ou erreur technique.</strong></p><p>Exception: 403 Client Error: Forbidden for url: https://ops.skeyes.be/opersite/opmet.do?cmd=init</p><p>Date/Heure: 2026-12-10 21:08:15</p></body></html>
+<!DOCTYPE html><html><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{color-scheme:dark}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:15px;padding:12px;margin:0;
+  background:transparent;color:#e0e0e8}
+.section{margin-bottom:16px;border-radius:10px;overflow:hidden;background:transparent}
+.section-header{padding:10px 14px;font-weight:700;font-size:16px;background:rgba(102,126,234,.12);border-bottom:1px solid #333350;border-radius:10px 10px 0 0;display:flex;align-items:center;gap:8px;color:#fff}
+.section-header .icon{font-size:18px}
+.entry{padding:8px 14px;font-family:'Cascadia Code','Fira Code','SF Mono',Consolas,monospace;font-size:13.5px;line-height:1.6;border-bottom:1px solid rgba(255,255,255,.06);white-space:pre-wrap;word-break:break-word;color:#e0e0e8}
+.entry:last-child{border-bottom:none}
+.entry-nil{color:#a0a0b8;font-style:italic}
+.entry-notprov{color:#a0a0b8;font-style:italic;font-size:12px}
+.icao{color:#f59e0b;font-weight:700}
+.timestamp{color:#a78bfa}
+.wx-wind{color:#60a5fa;font-weight:600}
+.wx-vis-good{color:#34d399}
+.wx-vis-bad{color:#fb923c;font-weight:600}
+.wx-phen{color:#f87171;font-weight:700}
+.wx-cloud{color:#c084fc}
+.wx-qnh{color:#2dd4bf;font-weight:600}
+.wx-temp{color:#fbbf24}
+.wx-trend{color:#f472b6;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.wx-mil-blu{color:#3b82f6}.wx-mil-wht{color:#e5e7eb}.wx-mil-grn{color:#22c55e}
+.wx-mil-ylo{color:#eab308}.wx-mil-amb{color:#f97316;font-weight:700}.wx-mil-red{color:#ef4444;font-weight:700}
+.gamet-block{padding:10px 14px;font-family:'Cascadia Code','Fira Code','SF Mono',Consolas,monospace;font-size:12px;line-height:1.6;white-space:pre-wrap;color:#e0e0e8}
+.gamet-label{color:#a78bfa;font-weight:700}
+.wx-alt{color:#38bdf8}
+.updated{text-align:center;padding:8px;font-size:11px;color:#a0a0b8}
+body.light{color:#333;color-scheme:light}
+body.light .section-header{color:#212121;border-color:#b0bec5}
+body.light .entry{color:#333;border-color:rgba(0,0,0,.08)}
+body.light .entry-nil,body.light .entry-notprov{color:#666}
+body.light .gamet-block{color:#333}
+body.light .updated{color:#666}
+</style>
+<script>
+try{
+  function _syncTheme(){
+    try{if(window.parent&&window.parent.document.body.classList.contains('light'))document.body.classList.add('light');else document.body.classList.remove('light');}catch(e){}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',_syncTheme);
+  else _syncTheme();
+}catch(e){}
+</script>
+</head><body>
+
+<div class="section"><div class="section-header"><span class="icon">🌤️</span>METAR</div>
+<div class="entry entry">METAR <span class="icao">EBBR</span> <span class="timestamp">102050Z</span> <span class="wx-wind">29012KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT014</span> <span class="wx-temp">09/07</span> <span class="wx-qnh">Q1007</span> <span class="wx-trend">TEMPO</span> <span class="wx-vis-bad">4000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN012TCU</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBCI</span> <span class="timestamp">102050Z</span> <span class="wx-wind">28010KT</span> <span class="wx-wind">250V320</span> <span class="wx-vis-good">9999</span> -<span class="wx-phen">SHRA</span> <span class="wx-cloud">FEW010</span> <span class="wx-cloud">SCT015</span> <span class="wx-cloud">BKN024</span> <span class="wx-temp">08/07</span> <span class="wx-qnh">Q1007</span> <span class="wx-trend">TEMPO</span> <span class="wx-vis-bad">4500</span> <span class="wx-phen">SHRA</span>=</div>
+<div class="entry entry-notprov"><span class="icao">EBSG</span> not provided</div>
+<div class="entry entry">METAR <span class="icao">EBAW</span> <span class="timestamp">102050Z</span> <span class="wx-wind">29016KT</span> <span class="wx-vis-good">6000</span> -<span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT011</span> <span class="wx-cloud">BKN014TCU</span> <span class="wx-cloud">BKN020</span> <span class="wx-temp">10/08</span> <span class="wx-qnh">Q1006</span> <span class="wx-trend">TEMPO</span> <span class="wx-wind">29020G30KT</span> <span class="wx-vis-bad">3500</span> <span class="wx-phen">SHRA</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBBE</span> <span class="timestamp">102055Z</span> AUTO <span class="wx-wind">29012KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">FEW011</span>/// <span class="wx-cloud">BKN014</span>/// <span class="wx-cloud">BKN028</span>/// <span class="wx-temp">09/07</span> <span class="wx-qnh">Q1006</span> <span class="wx-mil-grn">GRN</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBBL</span> <span class="timestamp">102055Z</span> AUTO <span class="wx-wind">30008KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">BKN012</span>/// <span class="wx-cloud">BKN070</span>/// <span class="wx-temp">09/08</span> <span class="wx-qnh">Q1005</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBCV</span> <span class="timestamp">102055Z</span> AUTO <span class="wx-wind">29013KT</span> //// <span class="wx-cloud">FEW018</span>/// <span class="wx-cloud">BKN047</span>/// <span class="wx-cloud">BKN120</span>/// <span class="wx-temp">09/08</span> <span class="wx-qnh">Q1008</span> <span class="wx-mil-blu">BLU</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBFN</span> <span class="timestamp">102055Z</span> AUTO <span class="wx-wind">31016KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">BKN022</span>/// <span class="wx-temp">11/08</span> <span class="wx-qnh">Q1009</span> <span class="wx-mil-wht">WHT</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBFS</span> <span class="timestamp">102055Z</span> AUTO <span class="wx-wind">29013KT</span> <span class="wx-vis-good">9999</span> -<span class="wx-phen">RA</span> <span class="wx-cloud">SCT010</span>/// <span class="wx-cloud">BKN015</span>/// <span class="wx-cloud">BKN021</span>/// <span class="wx-temp">08/07</span> <span class="wx-qnh">Q1007</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBLG</span> <span class="timestamp">102050Z</span> <span class="wx-wind">29012KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">FEW010</span> <span class="wx-cloud">SCT014</span> <span class="wx-cloud">BKN019</span> <span class="wx-temp">08/07</span> <span class="wx-qnh">Q1006</span> <span class="wx-trend">TEMPO</span> <span class="wx-vis-bad">4500</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN012</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBOS</span> <span class="timestamp">102050Z</span> <span class="wx-wind">31016KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">FEW009</span> <span class="wx-cloud">SCT021</span> <span class="wx-cloud">BKN040</span> <span class="wx-temp">10/08</span> <span class="wx-qnh">Q1008</span> <span class="wx-trend">TEMPO</span> <span class="wx-wind">30020G30KT</span>=</div>
+<div class="entry entry">METAR <span class="icao">ELLX</span> <span class="timestamp">102050Z</span> <span class="wx-wind">27012KT</span> <span class="wx-vis-good">9999</span> -<span class="wx-phen">SHRA</span> <span class="wx-cloud">FEW018TCU</span> <span class="wx-cloud">SCT025</span> <span class="wx-cloud">BKN032</span> <span class="wx-temp">07/06</span> <span class="wx-qnh">Q1005</span> <span class="wx-trend">TEMPO</span> <span class="wx-wind">27015G25KT</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN012TCU</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBSP</span> <span class="timestamp">102050Z</span> AUTO <span class="wx-wind">29012G24KT</span> <span class="wx-wind">260V330</span> <span class="wx-vis-good">9000</span> -<span class="wx-phen">RA</span> <span class="wx-cloud">SCT002</span>/// <span class="wx-cloud">BKN003</span>/// <span class="wx-cloud">OVC005</span>/// <span class="wx-temp">06/06</span> <span class="wx-qnh">Q1005</span>=</div>
+<div class="entry entry">METAR <span class="icao">EBSH</span> <span class="timestamp">102050Z</span> AUTO <span class="wx-wind">31015KT</span> <span class="wx-wind">270V340</span> <span class="wx-vis-good">9999</span> // <span class="wx-cloud">BKN003</span>/// <span class="wx-cloud">OVC005</span>/// <span class="wx-temp">06/06</span> <span class="wx-qnh">Q1006</span>=</div>
+<div class="entry entry-notprov"><span class="icao">EBKT</span> not provided</div>
+</div>
+<div class="section"><div class="section-header"><span class="icon">📋</span>TAF Court Terme</div>
+<div class="entry entry-notprov"><span class="icao">EBCI</span> NIL</div>
+<div class="entry entry-notprov"><span class="icao">EBSG</span> not provided</div>
+<div class="entry entry">TAF <span class="icao">EBAW</span> <span class="timestamp">102000Z</span> 1021/<span class="wx-vis-bad">1106</span> <span class="wx-wind">32008KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT016</span> <span class="wx-cloud">SCT040</span> <span class="wx-trend">PROB40</span> <span class="wx-trend">TEMPO</span> 1021/<span class="wx-vis-bad">1024</span> <span class="wx-wind">32015G25KT</span> <span class="wx-vis-bad">3000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN014TCU</span>=</div>
+<div class="entry entry">TAF <span class="icao">EBBE</span> <span class="timestamp">101541Z</span> 1019/<span class="wx-vis-bad">1107</span> <span class="wx-wind">28010G20KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">FEW015</span> <span class="wx-cloud">BKN020</span> <span class="wx-trend">TEMPO</span> 1019/<span class="wx-vis-bad">1102</span> <span class="wx-wind">32015G27KT</span> <span class="wx-vis-bad">3000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT005</span> <span class="wx-cloud">BKN010TCU</span> <span class="wx-trend">BECMG</span> 1101/<span class="wx-vis-bad">1103</span> <span class="wx-wind">29012KT</span> <span class="wx-cloud">SCT035</span>=</div>
+<div class="entry entry">TAF <span class="icao">EBBL</span> <span class="timestamp">101541Z</span> 1019/<span class="wx-vis-bad">1107</span> <span class="wx-wind">28012KT</span> <span class="wx-vis-good">8000</span> <span class="wx-cloud">SCT013</span> <span class="wx-cloud">BKN020</span> <span class="wx-trend">TEMPO</span> 1019/<span class="wx-vis-bad">1023</span> <span class="wx-wind">30010G20KT</span> <span class="wx-vis-bad">4000</span> -<span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT008TCU</span> <span class="wx-cloud">BKN010</span> <span class="wx-trend">BECMG</span> 1023/<span class="wx-vis-bad">1101</span> <span class="wx-wind">31005KT</span> <span class="wx-cloud">FEW015</span> <span class="wx-cloud">BKN020</span>=</div>
+<div class="entry entry">TAF <span class="icao">EBCV</span> <span class="timestamp">101541Z</span> 1019/<span class="wx-vis-bad">1107</span> <span class="wx-wind">29010G20KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT015</span> 1019/<span class="wx-vis-bad">1101</span> <span class="wx-wind">29012G22KT</span> <span class="wx-vis-good">5000</span> -<span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT010TCU</span> <span class="wx-trend">TEMPO</span> 1019/<span class="wx-vis-bad">1022</span> <span class="wx-wind">29014G25KT</span> <span class="wx-vis-bad">3000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN007TCU</span> BY <span class="icao">EBWM</span>=</div>
+<div class="entry entry">TAF <span class="icao">EBFN</span> <span class="timestamp">101541Z</span> 1019/<span class="wx-vis-bad">1107</span> <span class="wx-wind">28018G28KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">FEW022</span> <span class="wx-cloud">BKN050</span> <span class="wx-trend">TEMPO</span> 1019/<span class="wx-vis-bad">1022</span> <span class="wx-wind">30025G35KT</span> <span class="wx-vis-good">5000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT017TCU</span> <span class="wx-cloud">BKN030</span> <span class="wx-trend">BECMG</span> 1020/<span class="wx-vis-bad">1022</span> <span class="wx-wind">34015KT</span> <span class="wx-trend">PROB30</span> <span class="wx-trend">TEMPO</span> 1101/<span class="wx-vis-bad">1107</span> <span class="wx-wind">34015G25KT</span> <span class="wx-vis-bad">4000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN020TCU</span>=</div>
+<div class="entry entry">TAF <span class="icao">EBFS</span> <span class="timestamp">101541Z</span> 1019/<span class="wx-vis-bad">1107</span> <span class="wx-wind">30010G20KT</span> <span class="wx-vis-good">9999</span> <span class="wx-vis-good">NSW</span> <span class="wx-cloud">SCT010</span> <span class="wx-cloud">BKN015</span> <span class="wx-trend">TEMPO</span> 1019/<span class="wx-vis-bad">1102</span> <span class="wx-wind">30015G25KT</span> <span class="wx-vis-bad">3000</span> -<span class="wx-phen">SHRA</span> <span class="wx-cloud">FEW005</span> <span class="wx-cloud">SCT008TCU</span> <span class="wx-cloud">BKN010</span> <span class="wx-trend">BECMG</span> 1102/<span class="wx-vis-bad">1104</span> <span class="wx-wind">33010KT</span> <span class="wx-cloud">FEW012</span>=</div>
+<div class="entry entry-notprov"><span class="icao">EBSP</span> not provided</div>
+<div class="entry entry-notprov"><span class="icao">EBSH</span> not provided</div>
+<div class="entry entry-notprov"><span class="icao">EBKT</span> not provided</div>
+</div>
+<div class="section"><div class="section-header"><span class="icon">📋</span>TAF Long Terme</div>
+<div class="entry entry">TAF <span class="icao">EBBR</span> <span class="timestamp">101700Z</span> 1018/<span class="wx-vis-bad">1124</span> <span class="wx-wind">26012KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT015</span> <span class="wx-cloud">SCT025</span> <span class="wx-trend">TEMPO</span> 1018/<span class="wx-vis-bad">1023</span> <span class="wx-wind">29015G25KT</span> <span class="wx-vis-bad">3000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN012TCU</span> <span class="wx-trend">BECMG</span> 1021/<span class="wx-vis-bad">1023</span> <span class="wx-wind">32008KT</span> <span class="wx-trend">PROB40</span> <span class="wx-trend">TEMPO</span> 1114/<span class="wx-vis-bad">1122</span> <span class="wx-vis-bad">4000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN013TCU</span>=</div>
+<div class="entry entry">TAF <span class="icao">EBCI</span> <span class="timestamp">101700Z</span> 1018/<span class="wx-vis-bad">1124</span> <span class="wx-wind">25012KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT012</span> <span class="wx-cloud">BKN022</span> <span class="wx-trend">TEMPO</span> 1018/<span class="wx-vis-bad">1024</span> <span class="wx-wind">28015G25KT</span> <span class="wx-vis-bad">3000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT008</span> <span class="wx-cloud">BKN012TCU</span> <span class="wx-trend">BECMG</span> 1022/<span class="wx-vis-bad">1024</span> <span class="wx-wind">33008KT</span> <span class="wx-trend">PROB40</span> <span class="wx-trend">TEMPO</span> 1112/<span class="wx-vis-bad">1122</span> <span class="wx-vis-bad">4000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN013TCU</span> <span class="wx-trend">PROB40</span> <span class="wx-trend">TEMPO</span> 1122/<span class="wx-vis-bad">1124</span> <span class="wx-cloud">SCT006</span> <span class="wx-cloud">BKN008</span>=</div>
+<div class="entry entry-notprov"><span class="icao">EBSG</span> not provided</div>
+<div class="entry entry">TAF <span class="icao">EBLG</span> <span class="timestamp">101700Z</span> 1018/<span class="wx-vis-bad">1124</span> <span class="wx-wind">24011KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT012</span> <span class="wx-cloud">BKN025</span> <span class="wx-trend">TEMPO</span> 1018/<span class="wx-vis-bad">1023</span> <span class="wx-wind">28015G25KT</span> <span class="wx-vis-bad">3000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT008</span> <span class="wx-cloud">BKN012TCU</span> <span class="wx-trend">BECMG</span> 1022/<span class="wx-vis-bad">1024</span> <span class="wx-wind">32008KT</span> <span class="wx-trend">PROB40</span> <span class="wx-trend">TEMPO</span> 1112/<span class="wx-vis-bad">1122</span> <span class="wx-vis-bad">4000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN013TCU</span> <span class="wx-trend">PROB40</span> <span class="wx-trend">TEMPO</span> 1122/<span class="wx-vis-bad">1124</span> <span class="wx-cloud">SCT006</span> <span class="wx-cloud">BKN008</span>=</div>
+<div class="entry entry">TAF <span class="icao">EBOS</span> <span class="timestamp">101700Z</span> 1018/<span class="wx-vis-bad">1124</span> <span class="wx-wind">25018KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT013</span> <span class="wx-cloud">BKN025</span> <span class="wx-trend">TEMPO</span> 1018/<span class="wx-vis-bad">1023</span> <span class="wx-wind">29020G32KT</span> <span class="wx-vis-bad">3000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN014TCU</span> <span class="wx-trend">BECMG</span> 1023/<span class="wx-vis-bad">1101</span> <span class="wx-wind">34018KT</span> <span class="wx-trend">PROB40</span> <span class="wx-trend">TEMPO</span> 1110/<span class="wx-vis-bad">1120</span> <span class="wx-vis-bad">4000</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">BKN014TCU</span>=</div>
+<div class="entry entry">TAF <span class="icao">ELLX</span> <span class="timestamp">101700Z</span> 1018/<span class="wx-vis-bad">1124</span> <span class="wx-wind">29013KT</span> <span class="wx-vis-good">9999</span> <span class="wx-cloud">SCT009</span> <span class="wx-cloud">BKN016</span> <span class="wx-trend">TEMPO</span> 1018/<span class="wx-vis-bad">1024</span> <span class="wx-wind">24015G30KT</span> <span class="wx-trend">TEMPO</span> 1018/<span class="wx-vis-bad">1124</span> <span class="wx-phen">SHRA</span> <span class="wx-cloud">SCT007TCU</span> <span class="wx-cloud">BKN010</span>=</div>
+<div class="entry entry-notprov"><span class="icao">EBSP</span> not provided</div>
+<div class="entry entry-notprov"><span class="icao">EBSH</span> not provided</div>
+<div class="entry entry-notprov"><span class="icao">EBKT</span> not provided</div>
+</div>
+<div class="section"><div class="section-header"><span class="icon">⚠️</span>SIGMET</div>
+<div class="entry entry-nil">NIL</div>
+</div>
+<div class="section"><div class="section-header"><span class="icon">📄</span>GAMET</div>
+<div class="gamet-block">EBBU GAMET VALID 110000/110600 EBBR
+EBBU BRUSSELS FIR BLW <span class="wx-alt">FL100</span>
+SECN I
+<span class="gamet-label">SFC VIS:</span>                 00/03 <span class="wx-vis-bad">3000-5000M</span> <span class="wx-phen">RA</span> IN OCCLUSION
+
+<span class="gamet-label">SIG CLD:</span>                 00/04 SOUTH OF SAMBRE AND MEUSE <span class="wx-cloud">BKN</span>
+                         500/ABV10000FT AGL
+                         00/03 IN OCCLUSION EMBD TCU 1200/<span class="wx-alt">10000FT AGL</span>
+                         ISOL TCU 1200/<span class="wx-alt">8500FT AGL</span>
+ICE:                     00/03 IN OCCLUSION ABV <span class="wx-alt">FL050</span>
+TURB:                    00/04 E OF E00530 MOD SFC/<span class="wx-alt">FL025</span>
+SECN II
+<span class="gamet-label">PSYS:</span>                    00. COMPLEX LOW 981 HPA OVER THE BALTIC SEA
+                         .
+                         A BACKBENT OCCLUSION IS SITUATED OVER SE
+                         BELGIUM AND EVACUATES AROUND 03Z TOWARDS
+                         FRANCE  AND GERMANY.
+                         BEHIND ADVECTION OF POLAR MARITIME AIR FROM
+                         THE NNW.
+<span class="gamet-label">SFC WIND (30KT OR LESS):</span> 00/03 <span class="wx-wind">310-330/08-12KT</span>
+                         03/06 <span class="wx-wind">300-320/05-08KT</span>
+                         OFFSHORE <span class="wx-wind">330-350/20-25KT</span>
+<span class="gamet-label">WIND/T:</span>                   <span class="wx-alt">1000FT</span> <span class="wx-wind">320-340/20-25KT</span> <span class="wx-temp">PS05</span>
+                          <span class="wx-alt">2000FT</span> <span class="wx-wind">340-360/20-25KT</span> <span class="wx-temp">PS02</span>
+                          <span class="wx-alt">5000FT</span> <span class="wx-wind">330-350/25-30KT</span> <span class="wx-temp">MS04</span>
+                         <span class="wx-alt">10000FT</span> <span class="wx-wind">330-350/40-45KT</span> <span class="wx-temp">MS11</span>
+<span class="gamet-label">SFC VIS (<span class="wx-vis-good">5KM</span> OR MORE):</span>   +<span class="wx-vis-good">10KM</span>
+<span class="gamet-label">CLD:</span>                     <span class="wx-cloud">SCT</span> TO <span class="wx-cloud">BKN</span> CU SC AC 2000/<span class="wx-alt">8000FT AGL</span>
+<span class="gamet-label">FZLVL:</span>                   <span class="wx-alt">3000FT</span>
+<span class="gamet-label">MNM QNH:</span>                 <span class="wx-qnh">1007HPA</span>
+<span class="gamet-label">OTLK:</span>                    160600/121200
+  SFC VIS:               06/12 HIGH FENS <span class="wx-vis-bad">2000-4000M</span> <span class="wx-phen">RA</span> <span class="wx-phen">SN</span>
+  SIG CLD:               ISOL TCU 1200/ABV10000FT AGL
+=</div>
+</div>
+<div class="section"><div class="section-header"><span class="icon">📄</span>AIRMET</div>
+<div class="entry entry-nil">NIL</div>
+</div>
+<div class="updated">Mis à jour: 10/12/2026 21:14Z</div>
+</body></html>
